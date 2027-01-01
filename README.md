@@ -1,3 +1,8 @@
+> **Security warning.** The original version of this test task (its first commit) listed `stylelint-standard` in
+> `devDependencies`. That package is malware ([GHSA-3qxq-88j2-x37v](https://github.com/advisories/GHSA-3qxq-88j2-x37v),
+> MAL-2026-19233): installing it compromises the computer. It is removed here. Never install an older commit of this
+> repository; if you did, treat every secret on that computer as stolen.
+
 Goal
 ## Create a numeric input component.
 
